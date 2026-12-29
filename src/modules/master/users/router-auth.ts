@@ -12,7 +12,7 @@ const makeRouter = async ({ dbConnection }: IBaseAppInput) => {
   const router = Router();
 
   const routes: IRoute[] = [
-    { method: 'post', path: '/signup', controller: controller.signupController },
+    // { method: 'post', path: '/signup', controller: controller.signupController },
     { method: 'post', path: '/signin', controller: controller.signinController },
     { method: 'get', path: '/me', middlewares: [authMiddleware], controller: controller.meController },
     { method: 'post', path: '/refresh', middlewares: [refreshMiddleware], controller: controller.refreshController },
